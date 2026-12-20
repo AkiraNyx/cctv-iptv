@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T21:31:36+00:00",
+  "checked_at": "2026-12-20T21:48:13+00:00",
   "network": "GitHub-hosted runner",
   "fujian_playback_reverified": false,
   "playlist_sha256": "59560fffa0b58689f36e645e778639dea21e3c78569c11a7845176bf402f82cd",
@@ -7,11 +7,11 @@
   "feeds": {
     "best-fan": {
       "status": "downloaded",
-      "selected": 57
+      "selected": 53
     },
     "iptv-org": {
       "status": "downloaded",
-      "selected": 17
+      "selected": 16
     }
   },
   "results": [
@@ -36,9 +36,9 @@
         "field_order": null,
         "color_transfer": null,
         "color_primaries": null,
-        "video_mbps": 8.08,
-        "sample_seconds": 20.0,
-        "decoded_frames": 499
+        "video_mbps": 8.06,
+        "sample_seconds": 20.04,
+        "decoded_frames": 500
       },
       "ip_versions": [
         4
@@ -59,21 +59,21 @@
         "field_order": null,
         "color_transfer": null,
         "color_primaries": null,
-        "video_mbps": 4.07,
-        "sample_seconds": 19.76,
-        "decoded_frames": 493
+        "video_mbps": 4.0,
+        "sample_seconds": 20.0,
+        "decoded_frames": 500
       },
       "ip_versions": [
         4
       ],
-      "higher_than_snapshot": true
+      "higher_than_snapshot": false
     },
     {
       "channel": "CCTV-9",
       "source": "best-fan",
-      "url": "http://112.27.5.218:9901/tsfile/live/faacts/0009_1.m3u8?key=txiptv&playlive=1&authid=0",
+      "url": "http://114.241.110.52:85/tsfile/live/9/1009_1.m3u8?key=txiptv",
       "status": "unverified",
-      "reason": "video sample duration disagrees with HLS manifest"
+      "reason": "FFmpeg strict video decode failed"
     },
     {
       "channel": "CCTV-9",
@@ -103,14 +103,14 @@
         "field_order": null,
         "color_transfer": "bt709",
         "color_primaries": "bt709",
-        "video_mbps": 4.0,
+        "video_mbps": 4.03,
         "sample_seconds": 20.0,
         "decoded_frames": 500
       },
       "ip_versions": [
         4
       ],
-      "higher_than_snapshot": false
+      "higher_than_snapshot": true
     },
     {
       "channel": "CCTV-8",
@@ -126,7 +126,7 @@
         "field_order": null,
         "color_transfer": null,
         "color_primaries": null,
-        "video_mbps": 3.0,
+        "video_mbps": 3.01,
         "sample_seconds": 20.0,
         "decoded_frames": 500
       },
@@ -138,7 +138,7 @@
     {
       "channel": "CCTV-8",
       "source": "best-fan",
-      "url": "http://45.192.97.170:8880/play/265874.m3u8",
+      "url": "http://8.138.7.223/so/tool/live/20261201111447_00007.m3u8",
       "status": "video_decoded",
       "video": {
         "width": 1920,
@@ -149,7 +149,7 @@
         "field_order": null,
         "color_transfer": null,
         "color_primaries": null,
-        "video_mbps": 3.0,
+        "video_mbps": 3.01,
         "sample_seconds": 20.0,
         "decoded_frames": 500
       },
@@ -172,9 +172,9 @@
         "field_order": null,
         "color_transfer": null,
         "color_primaries": null,
-        "video_mbps": 1.18,
-        "sample_seconds": 20.0,
-        "decoded_frames": 500
+        "video_mbps": 0.7,
+        "sample_seconds": 22.56,
+        "decoded_frames": 564
       },
       "ip_versions": [
         4
@@ -191,25 +191,25 @@
     {
       "channel": "CCTV-7",
       "source": "best-fan",
-      "url": "http://112.123.243.37:50085/tsfile/live/0008_1.m3u8?key=txiptv&playlive=0&authid=0",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8",
       "status": "video_decoded",
       "video": {
         "width": 1920,
         "height": 1080,
         "codec": "h264",
-        "fps": 50.0,
+        "fps": 25.0,
         "pixel_format": "yuv420p",
         "field_order": null,
         "color_transfer": null,
         "color_primaries": null,
-        "video_mbps": 7.74,
+        "video_mbps": 3.01,
         "sample_seconds": 20.0,
-        "decoded_frames": 475
+        "decoded_frames": 500
       },
       "ip_versions": [
         4
       ],
-      "higher_than_snapshot": true
+      "higher_than_snapshot": false
     },
     {
       "channel": "CCTV-7",
@@ -225,30 +225,7 @@
         "field_order": null,
         "color_transfer": null,
         "color_primaries": null,
-        "video_mbps": 3.03,
-        "sample_seconds": 20.0,
-        "decoded_frames": 500
-      },
-      "ip_versions": [
-        4
-      ],
-      "higher_than_snapshot": false
-    },
-    {
-      "channel": "CCTV-7",
-      "source": "best-fan",
-      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8",
-      "status": "video_decoded",
-      "video": {
-        "width": 1920,
-        "height": 1080,
-        "codec": "h264",
-        "fps": 25.0,
-        "pixel_format": "yuv420p",
-        "field_order": null,
-        "color_transfer": null,
-        "color_primaries": null,
-        "video_mbps": 3.0,
+        "video_mbps": 3.01,
         "sample_seconds": 20.0,
         "decoded_frames": 500
       },
@@ -266,19 +243,26 @@
         "width": 1280,
         "height": 720,
         "codec": "h264",
-        "fps": 30.0,
+        "fps": 25.0,
         "pixel_format": "yuv420p",
         "field_order": null,
-        "color_transfer": "bt709",
-        "color_primaries": "bt709",
-        "video_mbps": 0.24,
-        "sample_seconds": 25.0,
-        "decoded_frames": 750
+        "color_transfer": null,
+        "color_primaries": null,
+        "video_mbps": 0.7,
+        "sample_seconds": 22.56,
+        "decoded_frames": 564
       },
       "ip_versions": [
         4
       ],
       "higher_than_snapshot": false
+    },
+    {
+      "channel": "CCTV-7",
+      "source": "best-fan",
+      "url": "http://114.241.110.52:85/tsfile/live/7/1007_1.m3u8?key=txiptv",
+      "status": "unverified",
+      "reason": "FFmpeg strict video decode failed"
     },
     {
       "channel": "CCTV-6",
@@ -286,29 +270,6 @@
       "url": "http://zterr.hvs.fj.chinamobile.com:6060/PLTV/88888888/224/3221227260/index.m3u8?servicetype=1",
       "status": "unverified",
       "reason": "download failed (curl 28, HTTP 000)"
-    },
-    {
-      "channel": "CCTV-6",
-      "source": "best-fan",
-      "url": "http://45.192.97.170:8880/play/265872.m3u8",
-      "status": "video_decoded",
-      "video": {
-        "width": 1920,
-        "height": 1080,
-        "codec": "h264",
-        "fps": 25.0,
-        "pixel_format": "yuv420p",
-        "field_order": null,
-        "color_transfer": null,
-        "color_primaries": null,
-        "video_mbps": 3.01,
-        "sample_seconds": 20.0,
-        "decoded_frames": 500
-      },
-      "ip_versions": [
-        4
-      ],
-      "higher_than_snapshot": false
     },
     {
       "channel": "CCTV-6",
@@ -324,7 +285,30 @@
         "field_order": null,
         "color_transfer": null,
         "color_primaries": null,
-        "video_mbps": 3.01,
+        "video_mbps": 2.98,
+        "sample_seconds": 20.0,
+        "decoded_frames": 500
+      },
+      "ip_versions": [
+        4
+      ],
+      "higher_than_snapshot": false
+    },
+    {
+      "channel": "CCTV-6",
+      "source": "best-fan",
+      "url": "http://45.192.97.170:8880/play/265872.m3u8",
+      "status": "video_decoded",
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "codec": "h264",
+        "fps": 25.0,
+        "pixel_format": "yuv420p",
+        "field_order": null,
+        "color_transfer": null,
+        "color_primaries": null,
+        "video_mbps": 2.98,
         "sample_seconds": 20.0,
         "decoded_frames": 500
       },
@@ -347,7 +331,7 @@
         "field_order": null,
         "color_transfer": null,
         "color_primaries": null,
-        "video_mbps": 0.73,
+        "video_mbps": 0.58,
         "sample_seconds": 20.0,
         "decoded_frames": 500
       },
@@ -359,16 +343,16 @@
     {
       "channel": "CCTV-6",
       "source": "best-fan",
-      "url": "http://59.39.89.130:60901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0",
+      "url": "http://114.241.110.52:85/tsfile/live/6/1006_1.m3u8?key=txiptv",
       "status": "unverified",
-      "reason": "download failed (curl 28, HTTP 000)"
+      "reason": "FFmpeg strict video decode failed"
     },
     {
       "channel": "CCTV-6",
       "source": "iptv-org",
       "url": "https://live.eac-news.com/CCTV/streams/cctv6.m3u8",
       "status": "unverified",
-      "reason": "HTTP 500"
+      "reason": "HTTP 523"
     },
     {
       "channel": "CCTV-5+",
@@ -376,6 +360,29 @@
       "url": "http://zterr.hvs.fj.chinamobile.com:6060/PLTV/88888888/224/3221225939/index.m3u8?servicetype=1",
       "status": "unverified",
       "reason": "download failed (curl 28, HTTP 000)"
+    },
+    {
+      "channel": "CCTV-5+",
+      "source": "best-fan",
+      "url": "http://8.138.7.223/so/tool/live/20261201111447_00004.m3u8",
+      "status": "video_decoded",
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "codec": "h264",
+        "fps": 25.0,
+        "pixel_format": "yuv420p",
+        "field_order": null,
+        "color_transfer": null,
+        "color_primaries": null,
+        "video_mbps": 3.03,
+        "sample_seconds": 20.0,
+        "decoded_frames": 500
+      },
+      "ip_versions": [
+        4
+      ],
+      "higher_than_snapshot": false
     },
     {
       "channel": "CCTV-5+",
@@ -391,9 +398,9 @@
         "field_order": null,
         "color_transfer": null,
         "color_primaries": null,
-        "video_mbps": 2.98,
-        "sample_seconds": 21.0,
-        "decoded_frames": 525
+        "video_mbps": 3.0,
+        "sample_seconds": 20.0,
+        "decoded_frames": 500
       },
       "ip_versions": [
         4
@@ -403,16 +410,9 @@
     {
       "channel": "CCTV-5+",
       "source": "best-fan",
-      "url": "http://59.39.89.130:60901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0",
+      "url": "http://223.112.114.228:50080/newlive/live/hls/180/live.m3u8",
       "status": "unverified",
-      "reason": "download failed (curl 28, HTTP 000)"
-    },
-    {
-      "channel": "CCTV-5+",
-      "source": "best-fan",
-      "url": "http://114.241.110.52:85/tsfile/live/23/1023_1.m3u8?key=txiptv",
-      "status": "unverified",
-      "reason": "FFmpeg strict video decode failed"
+      "reason": "download failed (curl 28, HTTP 200)"
     },
     {
       "channel": "CCTV-5+",
@@ -431,43 +431,20 @@
     {
       "channel": "CCTV-5",
       "source": "best-fan",
-      "url": "http://112.123.243.37:50085/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0",
+      "url": "http://124.90.45.52:9901/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0",
       "status": "video_decoded",
       "video": {
-        "width": 1920,
-        "height": 1080,
+        "width": 720,
+        "height": 576,
         "codec": "h264",
         "fps": 50.0,
         "pixel_format": "yuv420p",
         "field_order": null,
-        "color_transfer": null,
-        "color_primaries": null,
-        "video_mbps": 8.02,
-        "sample_seconds": 20.0,
-        "decoded_frames": 483
-      },
-      "ip_versions": [
-        4
-      ],
-      "higher_than_snapshot": true
-    },
-    {
-      "channel": "CCTV-5",
-      "source": "best-fan",
-      "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv5hd.m3u8?auth=testpub",
-      "status": "video_decoded",
-      "video": {
-        "width": 1920,
-        "height": 1080,
-        "codec": "h264",
-        "fps": 25.0,
-        "pixel_format": "yuv420p",
-        "field_order": null,
-        "color_transfer": null,
-        "color_primaries": null,
-        "video_mbps": 3.32,
-        "sample_seconds": 19.56,
-        "decoded_frames": 489
+        "color_transfer": "bt470bg",
+        "color_primaries": "bt470bg",
+        "video_mbps": 2.06,
+        "sample_seconds": 10.22,
+        "decoded_frames": 240
       },
       "ip_versions": [
         4
@@ -477,25 +454,9 @@
     {
       "channel": "CCTV-5",
       "source": "best-fan",
-      "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub",
-      "status": "video_decoded",
-      "video": {
-        "width": 1920,
-        "height": 1080,
-        "codec": "h264",
-        "fps": 25.0,
-        "pixel_format": "yuv420p",
-        "field_order": null,
-        "color_transfer": null,
-        "color_primaries": null,
-        "video_mbps": 3.28,
-        "sample_seconds": 20.2,
-        "decoded_frames": 505
-      },
-      "ip_versions": [
-        4
-      ],
-      "higher_than_snapshot": false
+      "url": "http://221.7.175.154:8445/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0",
+      "status": "unverified",
+      "reason": "FFmpeg strict video decode failed"
     },
     {
       "channel": "CCTV-4K",
@@ -503,72 +464,6 @@
       "url": "http://zterr.hvs.fj.chinamobile.com:6060/PLTV/88888888/224/3221227510/index.m3u8?servicetype=1",
       "status": "unverified",
       "reason": "download failed (curl 28, HTTP 000)"
-    },
-    {
-      "channel": "CCTV-4K",
-      "source": "best-fan",
-      "url": "http://107.150.60.122/live/cctv4k.m3u8",
-      "status": "4k_label_mismatch",
-      "video": {
-        "width": 1920,
-        "height": 1080,
-        "codec": "h264",
-        "fps": 25.0,
-        "pixel_format": "yuv420p",
-        "field_order": null,
-        "color_transfer": null,
-        "color_primaries": null,
-        "video_mbps": 2.44,
-        "sample_seconds": 20.0,
-        "decoded_frames": 500
-      },
-      "ip_versions": [
-        4
-      ]
-    },
-    {
-      "channel": "CCTV-4K",
-      "source": "best-fan",
-      "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv4k.m3u8?auth=test20251009",
-      "status": "4k_label_mismatch",
-      "video": {
-        "width": 1920,
-        "height": 1080,
-        "codec": "h264",
-        "fps": 25.0,
-        "pixel_format": "yuv420p",
-        "field_order": null,
-        "color_transfer": null,
-        "color_primaries": null,
-        "video_mbps": 2.44,
-        "sample_seconds": 20.0,
-        "decoded_frames": 500
-      },
-      "ip_versions": [
-        4
-      ]
-    },
-    {
-      "channel": "CCTV-4K",
-      "source": "best-fan",
-      "url": "http://104.152.209.49:8181/720p/cctv4k.m3u8",
-      "status": "4k_label_mismatch",
-      "video": {
-        "width": 1920,
-        "height": 1080,
-        "codec": "h264",
-        "fps": 25.0,
-        "pixel_format": "yuv420p",
-        "field_order": null,
-        "color_transfer": null,
-        "color_primaries": null,
-        "video_mbps": 2.42,
-        "sample_seconds": 20.0,
-        "decoded_frames": 500
-      },
-      "ip_versions": [
-        4
-      ]
     },
     {
       "channel": "CCTV-4K",
@@ -587,41 +482,18 @@
     {
       "channel": "CCTV-4",
       "source": "best-fan",
-      "url": "http://112.123.243.37:50085/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0",
+      "url": "http://8.138.7.223/so/tool/live/20261201111447_00002.m3u8",
       "status": "video_decoded",
       "video": {
         "width": 1920,
         "height": 1080,
-        "codec": "h264",
-        "fps": 50.0,
-        "pixel_format": "yuv420p",
-        "field_order": null,
-        "color_transfer": null,
-        "color_primaries": null,
-        "video_mbps": 8.09,
-        "sample_seconds": 19.92,
-        "decoded_frames": 494
-      },
-      "ip_versions": [
-        4
-      ],
-      "higher_than_snapshot": true
-    },
-    {
-      "channel": "CCTV-4",
-      "source": "best-fan",
-      "url": "http://173.208.234.146/live/cctv4.m3u8",
-      "status": "video_decoded",
-      "video": {
-        "width": 1280,
-        "height": 720,
         "codec": "h264",
         "fps": 25.0,
         "pixel_format": "yuv420p",
         "field_order": null,
         "color_transfer": null,
         "color_primaries": null,
-        "video_mbps": 2.3,
+        "video_mbps": 3.01,
         "sample_seconds": 20.0,
         "decoded_frames": 500
       },
@@ -633,9 +505,48 @@
     {
       "channel": "CCTV-4",
       "source": "best-fan",
-      "url": "http://59.39.89.130:60901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0",
-      "status": "unverified",
-      "reason": "download failed (curl 28, HTTP 000)"
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8",
+      "status": "video_decoded",
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "codec": "h264",
+        "fps": 25.0,
+        "pixel_format": "yuv420p",
+        "field_order": null,
+        "color_transfer": null,
+        "color_primaries": null,
+        "video_mbps": 3.0,
+        "sample_seconds": 20.0,
+        "decoded_frames": 500
+      },
+      "ip_versions": [
+        4
+      ],
+      "higher_than_snapshot": false
+    },
+    {
+      "channel": "CCTV-4",
+      "source": "best-fan",
+      "url": "http://45.192.97.170:8880/play/265870.m3u8",
+      "status": "video_decoded",
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "codec": "h264",
+        "fps": 25.0,
+        "pixel_format": "yuv420p",
+        "field_order": null,
+        "color_transfer": null,
+        "color_primaries": null,
+        "video_mbps": 3.0,
+        "sample_seconds": 20.0,
+        "decoded_frames": 500
+      },
+      "ip_versions": [
+        4
+      ],
+      "higher_than_snapshot": false
     },
     {
       "channel": "CCTV-3",
@@ -643,6 +554,75 @@
       "url": "http://zterr.hvs.fj.chinamobile.com:6060/PLTV/88888888/224/3221227445/index.m3u8?servicetype=1",
       "status": "unverified",
       "reason": "download failed (curl 28, HTTP 000)"
+    },
+    {
+      "channel": "CCTV-3",
+      "source": "best-fan",
+      "url": "http://45.192.97.170:8880/play/265869.m3u8",
+      "status": "video_decoded",
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "codec": "h264",
+        "fps": 25.0,
+        "pixel_format": "yuv420p",
+        "field_order": null,
+        "color_transfer": null,
+        "color_primaries": null,
+        "video_mbps": 3.0,
+        "sample_seconds": 20.0,
+        "decoded_frames": 500
+      },
+      "ip_versions": [
+        4
+      ],
+      "higher_than_snapshot": false
+    },
+    {
+      "channel": "CCTV-3",
+      "source": "best-fan",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8",
+      "status": "video_decoded",
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "codec": "h264",
+        "fps": 25.0,
+        "pixel_format": "yuv420p",
+        "field_order": null,
+        "color_transfer": null,
+        "color_primaries": null,
+        "video_mbps": 3.0,
+        "sample_seconds": 20.0,
+        "decoded_frames": 500
+      },
+      "ip_versions": [
+        4
+      ],
+      "higher_than_snapshot": false
+    },
+    {
+      "channel": "CCTV-3",
+      "source": "best-fan",
+      "url": "http://8.138.7.223/so/tool/live/20261201111447_00001.m3u8",
+      "status": "video_decoded",
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "codec": "h264",
+        "fps": 25.0,
+        "pixel_format": "yuv420p",
+        "field_order": null,
+        "color_transfer": null,
+        "color_primaries": null,
+        "video_mbps": 3.0,
+        "sample_seconds": 20.0,
+        "decoded_frames": 500
+      },
+      "ip_versions": [
+        4
+      ],
+      "higher_than_snapshot": false
     },
     {
       "channel": "CCTV-3",
@@ -658,9 +638,9 @@
         "field_order": null,
         "color_transfer": "bt709",
         "color_primaries": "bt709",
-        "video_mbps": 0.55,
-        "sample_seconds": 25.0,
-        "decoded_frames": 750
+        "video_mbps": 0.38,
+        "sample_seconds": 16.67,
+        "decoded_frames": 500
       },
       "ip_versions": [
         4
@@ -668,55 +648,11 @@
       "higher_than_snapshot": false
     },
     {
-      "channel": "CCTV-3",
-      "source": "best-fan",
-      "url": "http://125.42.150.191:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0",
-      "status": "unverified",
-      "reason": "download failed (curl 7, HTTP 000)"
-    },
-    {
-      "channel": "CCTV-3",
-      "source": "best-fan",
-      "url": "http://221.13.234.184:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0",
-      "status": "unverified",
-      "reason": "download failed (curl 28, HTTP 000)"
-    },
-    {
-      "channel": "CCTV-3",
-      "source": "best-fan",
-      "url": "http://59.39.89.130:60901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0",
-      "status": "unverified",
-      "reason": "download failed (curl 28, HTTP 000)"
-    },
-    {
       "channel": "CCTV-2",
       "source": "fujian_snapshot",
       "url": "http://zterr.hvs.fj.chinamobile.com:6060/PLTV/88888888/224/3221225923/index.m3u8?servicetype=1",
       "status": "unverified",
       "reason": "download failed (curl 28, HTTP 000)"
-    },
-    {
-      "channel": "CCTV-2",
-      "source": "best-fan",
-      "url": "http://112.123.243.37:50085/tsfile/live/0002_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "status": "video_decoded",
-      "video": {
-        "width": 1920,
-        "height": 1080,
-        "codec": "h264",
-        "fps": 50.0,
-        "pixel_format": "yuv420p",
-        "field_order": null,
-        "color_transfer": null,
-        "color_primaries": null,
-        "video_mbps": 8.01,
-        "sample_seconds": 20.04,
-        "decoded_frames": 492
-      },
-      "ip_versions": [
-        4
-      ],
-      "higher_than_snapshot": true
     },
     {
       "channel": "CCTV-2",
@@ -755,7 +691,30 @@
         "field_order": null,
         "color_transfer": null,
         "color_primaries": null,
-        "video_mbps": 3.03,
+        "video_mbps": 2.98,
+        "sample_seconds": 20.0,
+        "decoded_frames": 500
+      },
+      "ip_versions": [
+        4
+      ],
+      "higher_than_snapshot": false
+    },
+    {
+      "channel": "CCTV-2",
+      "source": "best-fan",
+      "url": "http://45.192.97.170:8880/play/265868.m3u8",
+      "status": "video_decoded",
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "codec": "h264",
+        "fps": 25.0,
+        "pixel_format": "yuv420p",
+        "field_order": null,
+        "color_transfer": null,
+        "color_primaries": null,
+        "video_mbps": 2.98,
         "sample_seconds": 20.0,
         "decoded_frames": 500
       },
@@ -773,14 +732,14 @@
         "width": 1280,
         "height": 720,
         "codec": "h264",
-        "fps": 30.0,
+        "fps": 25.0,
         "pixel_format": "yuv420p",
         "field_order": null,
-        "color_transfer": "bt709",
-        "color_primaries": "bt709",
-        "video_mbps": 0.55,
-        "sample_seconds": 25.0,
-        "decoded_frames": 750
+        "color_transfer": null,
+        "color_primaries": null,
+        "video_mbps": 1.11,
+        "sample_seconds": 20.0,
+        "decoded_frames": 500
       },
       "ip_versions": [
         4
@@ -797,19 +756,19 @@
     {
       "channel": "CCTV-17",
       "source": "best-fan",
-      "url": "http://74.91.26.218:82/live/cctv17hd.m3u8",
+      "url": "http://45.192.97.170:8880/play/265882.m3u8",
       "status": "video_decoded",
       "video": {
-        "width": 1280,
-        "height": 720,
+        "width": 1920,
+        "height": 1080,
         "codec": "h264",
-        "fps": 30.0,
+        "fps": 25.0,
         "pixel_format": "yuv420p",
         "field_order": null,
-        "color_transfer": "bt709",
-        "color_primaries": "bt709",
-        "video_mbps": 0.28,
-        "sample_seconds": 16.67,
+        "color_transfer": null,
+        "color_primaries": null,
+        "video_mbps": 4.02,
+        "sample_seconds": 20.0,
         "decoded_frames": 500
       },
       "ip_versions": [
@@ -820,14 +779,30 @@
     {
       "channel": "CCTV-17",
       "source": "best-fan",
-      "url": "http://59.39.89.130:60901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0",
-      "status": "unverified",
-      "reason": "download failed (curl 28, HTTP 000)"
+      "url": "http://74.91.26.218:82/live/cctv17hd.m3u8",
+      "status": "video_decoded",
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "codec": "h264",
+        "fps": 25.0,
+        "pixel_format": "yuv420p",
+        "field_order": null,
+        "color_transfer": null,
+        "color_primaries": null,
+        "video_mbps": 0.7,
+        "sample_seconds": 22.56,
+        "decoded_frames": 564
+      },
+      "ip_versions": [
+        4
+      ],
+      "higher_than_snapshot": false
     },
     {
       "channel": "CCTV-17",
       "source": "best-fan",
-      "url": "http://112.27.5.218:9901/tsfile/live/0019_1.m3u8?key=txiptv&playlive=1&authid=0",
+      "url": "http://113.195.172.192:1808/hls/42/index.m3u8",
       "status": "unverified",
       "reason": "download failed (curl 28, HTTP 200)"
     },
@@ -848,7 +823,7 @@
     {
       "channel": "CCTV-16",
       "source": "best-fan",
-      "url": "http://198.204.228.26/live/cctv164k.m3u8",
+      "url": "http://112.27.5.218:9901/tsfile/live/faacts/1001_1.m3u8?key=txiptv&playlive=1&authid=0",
       "status": "video_decoded",
       "video": {
         "width": 1920,
@@ -859,7 +834,30 @@
         "field_order": null,
         "color_transfer": null,
         "color_primaries": null,
-        "video_mbps": 3.63,
+        "video_mbps": 6.14,
+        "sample_seconds": 10.0,
+        "decoded_frames": 250
+      },
+      "ip_versions": [
+        4
+      ],
+      "higher_than_snapshot": true
+    },
+    {
+      "channel": "CCTV-16",
+      "source": "best-fan",
+      "url": "http://107.150.60.122/live/cctv164k.m3u8",
+      "status": "video_decoded",
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "codec": "h264",
+        "fps": 25.0,
+        "pixel_format": "yuv420p",
+        "field_order": null,
+        "color_transfer": null,
+        "color_primaries": null,
+        "video_mbps": 3.6,
         "sample_seconds": 20.0,
         "decoded_frames": 500
       },
@@ -871,32 +869,9 @@
     {
       "channel": "CCTV-16",
       "source": "best-fan",
-      "url": "http://173.208.234.146/live/cctv16.m3u8",
-      "status": "video_decoded",
-      "video": {
-        "width": 1920,
-        "height": 1080,
-        "codec": "h264",
-        "fps": 25.0,
-        "pixel_format": "yuv420p",
-        "field_order": null,
-        "color_transfer": null,
-        "color_primaries": null,
-        "video_mbps": 3.24,
-        "sample_seconds": 20.48,
-        "decoded_frames": 512
-      },
-      "ip_versions": [
-        4
-      ],
-      "higher_than_snapshot": false
-    },
-    {
-      "channel": "CCTV-16",
-      "source": "best-fan",
-      "url": "http://112.27.5.218:9901/tsfile/live/faacts/1001_1.m3u8?key=txiptv&playlive=1&authid=0",
+      "url": "http://122.136.195.178:8085/hls/16/index.m3u8",
       "status": "unverified",
-      "reason": "download failed (curl 28, HTTP 200)"
+      "reason": "video sample duration disagrees with HLS manifest"
     },
     {
       "channel": "CCTV-16",
@@ -938,32 +913,48 @@
     {
       "channel": "CCTV-15",
       "source": "best-fan",
-      "url": "http://74.91.26.218:82/live/cctv15hd.m3u8",
+      "url": "http://45.192.97.170:8880/play/265881.m3u8",
       "status": "video_decoded",
       "video": {
-        "width": 1280,
-        "height": 720,
+        "width": 1920,
+        "height": 1080,
         "codec": "h264",
         "fps": 25.0,
         "pixel_format": "yuv420p",
         "field_order": null,
         "color_transfer": null,
         "color_primaries": null,
-        "video_mbps": 0.44,
-        "sample_seconds": 21.12,
-        "decoded_frames": 528
+        "video_mbps": 4.03,
+        "sample_seconds": 20.0,
+        "decoded_frames": 500
+      },
+      "ip_versions": [
+        4
+      ],
+      "higher_than_snapshot": true
+    },
+    {
+      "channel": "CCTV-15",
+      "source": "best-fan",
+      "url": "http://74.91.26.218:82/live/cctv15hd.m3u8",
+      "status": "video_decoded",
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "codec": "h264",
+        "fps": 30.0,
+        "pixel_format": "yuv420p",
+        "field_order": null,
+        "color_transfer": "bt709",
+        "color_primaries": "bt709",
+        "video_mbps": 0.3,
+        "sample_seconds": 25.0,
+        "decoded_frames": 750
       },
       "ip_versions": [
         4
       ],
       "higher_than_snapshot": false
-    },
-    {
-      "channel": "CCTV-15",
-      "source": "best-fan",
-      "url": "http://114.241.110.52:85/tsfile/live/15/1015_1.m3u8?key=txiptv",
-      "status": "unverified",
-      "reason": "FFmpeg strict video decode failed"
     },
     {
       "channel": "CCTV-14",
@@ -1009,7 +1000,7 @@
         "field_order": null,
         "color_transfer": null,
         "color_primaries": null,
-        "video_mbps": 3.95,
+        "video_mbps": 3.99,
         "sample_seconds": 20.0,
         "decoded_frames": 500
       },
@@ -1033,8 +1024,8 @@
         "color_transfer": "bt709",
         "color_primaries": "bt709",
         "video_mbps": 0.32,
-        "sample_seconds": 20.4,
-        "decoded_frames": 612
+        "sample_seconds": 16.67,
+        "decoded_frames": 500
       },
       "ip_versions": [
         4
@@ -1047,29 +1038,6 @@
       "url": "http://zterr.hvs.fj.chinamobile.com:6060/PLTV/88888888/224/3221227237/index.m3u8?servicetype=1",
       "status": "unverified",
       "reason": "download failed (curl 28, HTTP 000)"
-    },
-    {
-      "channel": "CCTV-13",
-      "source": "best-fan",
-      "url": "http://112.123.243.37:50085/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "status": "video_decoded",
-      "video": {
-        "width": 1920,
-        "height": 1080,
-        "codec": "h264",
-        "fps": 50.0,
-        "pixel_format": "yuv420p",
-        "field_order": null,
-        "color_transfer": null,
-        "color_primaries": null,
-        "video_mbps": 8.03,
-        "sample_seconds": 20.04,
-        "decoded_frames": 493
-      },
-      "ip_versions": [
-        4
-      ],
-      "higher_than_snapshot": true
     },
     {
       "channel": "CCTV-13",
@@ -1108,14 +1076,37 @@
         "field_order": null,
         "color_transfer": null,
         "color_primaries": null,
-        "video_mbps": 3.99,
+        "video_mbps": 3.98,
         "sample_seconds": 20.0,
-        "decoded_frames": 499
+        "decoded_frames": 500
       },
       "ip_versions": [
         4
       ],
-      "higher_than_snapshot": true
+      "higher_than_snapshot": false
+    },
+    {
+      "channel": "CCTV-13",
+      "source": "best-fan",
+      "url": "http://8.138.7.223/so/tool/live/20261201111447_00012.m3u8",
+      "status": "video_decoded",
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "codec": "h264",
+        "fps": 25.0,
+        "pixel_format": "yuv420p",
+        "field_order": null,
+        "color_transfer": null,
+        "color_primaries": null,
+        "video_mbps": 3.98,
+        "sample_seconds": 20.0,
+        "decoded_frames": 500
+      },
+      "ip_versions": [
+        4
+      ],
+      "higher_than_snapshot": false
     },
     {
       "channel": "CCTV-13",
@@ -1123,17 +1114,17 @@
       "url": "http://74.91.26.218:82/live/cctv13hd.m3u8",
       "status": "video_decoded",
       "video": {
-        "width": 1280,
-        "height": 720,
+        "width": 1920,
+        "height": 1080,
         "codec": "h264",
-        "fps": 30.0,
+        "fps": 25.0,
         "pixel_format": "yuv420p",
         "field_order": null,
-        "color_transfer": "bt709",
-        "color_primaries": "bt709",
-        "video_mbps": 0.24,
-        "sample_seconds": 25.0,
-        "decoded_frames": 750
+        "color_transfer": null,
+        "color_primaries": null,
+        "video_mbps": 3.37,
+        "sample_seconds": 16.4,
+        "decoded_frames": 410
       },
       "ip_versions": [
         4
@@ -1157,66 +1148,20 @@
     {
       "channel": "CCTV-12",
       "source": "best-fan",
-      "url": "http://112.123.243.37:50085/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "status": "video_decoded",
-      "video": {
-        "width": 1920,
-        "height": 1080,
-        "codec": "h264",
-        "fps": 50.0,
-        "pixel_format": "yuv420p",
-        "field_order": null,
-        "color_transfer": null,
-        "color_primaries": null,
-        "video_mbps": 8.18,
-        "sample_seconds": 20.0,
-        "decoded_frames": 494
-      },
-      "ip_versions": [
-        4
-      ],
-      "higher_than_snapshot": true
-    },
-    {
-      "channel": "CCTV-12",
-      "source": "best-fan",
-      "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv12hd.m3u8?auth=testpub",
-      "status": "video_decoded",
-      "video": {
-        "width": 1920,
-        "height": 1080,
-        "codec": "h264",
-        "fps": 25.0,
-        "pixel_format": "yuv420p",
-        "field_order": null,
-        "color_transfer": null,
-        "color_primaries": null,
-        "video_mbps": 3.2,
-        "sample_seconds": 20.0,
-        "decoded_frames": 500
-      },
-      "ip_versions": [
-        4
-      ],
-      "higher_than_snapshot": false
-    },
-    {
-      "channel": "CCTV-12",
-      "source": "iptv-org",
       "url": "http://74.91.26.218:82/live/cctv12hd.m3u8",
       "status": "video_decoded",
       "video": {
         "width": 1280,
         "height": 720,
         "codec": "h264",
-        "fps": 30.0,
+        "fps": 25.0,
         "pixel_format": "yuv420p",
         "field_order": null,
-        "color_transfer": "bt709",
-        "color_primaries": "bt709",
-        "video_mbps": 0.55,
-        "sample_seconds": 25.0,
-        "decoded_frames": 750
+        "color_transfer": null,
+        "color_primaries": null,
+        "video_mbps": 1.52,
+        "sample_seconds": 20.0,
+        "decoded_frames": 500
       },
       "ip_versions": [
         4
@@ -1229,6 +1174,13 @@
       "url": "http://114.241.110.52:85/tsfile/live/12/1012_1.m3u8?key=txiptv",
       "status": "unverified",
       "reason": "FFmpeg strict video decode failed"
+    },
+    {
+      "channel": "CCTV-12",
+      "source": "best-fan",
+      "url": "http://104.152.209.49:8181/720p/cctv12.m3u8",
+      "status": "unverified",
+      "reason": "download failed (curl 7, HTTP 000)"
     },
     {
       "channel": "CCTV-11",
@@ -1251,14 +1203,14 @@
         "field_order": null,
         "color_transfer": null,
         "color_primaries": null,
-        "video_mbps": 4.01,
+        "video_mbps": 3.96,
         "sample_seconds": 20.0,
         "decoded_frames": 500
       },
       "ip_versions": [
         4
       ],
-      "higher_than_snapshot": true
+      "higher_than_snapshot": false
     },
     {
       "channel": "CCTV-11",
@@ -1274,14 +1226,14 @@
         "field_order": null,
         "color_transfer": null,
         "color_primaries": null,
-        "video_mbps": 4.01,
+        "video_mbps": 3.95,
         "sample_seconds": 20.0,
         "decoded_frames": 500
       },
       "ip_versions": [
         4
       ],
-      "higher_than_snapshot": true
+      "higher_than_snapshot": false
     },
     {
       "channel": "CCTV-11",
@@ -1297,9 +1249,9 @@
         "field_order": null,
         "color_transfer": "bt709",
         "color_primaries": "bt709",
-        "video_mbps": 0.55,
-        "sample_seconds": 25.0,
-        "decoded_frames": 750
+        "video_mbps": 0.32,
+        "sample_seconds": 16.67,
+        "decoded_frames": 500
       },
       "ip_versions": [
         4
@@ -1323,25 +1275,48 @@
     {
       "channel": "CCTV-10",
       "source": "best-fan",
-      "url": "http://112.123.243.37:50085/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8",
       "status": "video_decoded",
       "video": {
         "width": 1920,
         "height": 1080,
         "codec": "h264",
-        "fps": 50.0,
+        "fps": 25.0,
         "pixel_format": "yuv420p",
         "field_order": null,
         "color_transfer": null,
         "color_primaries": null,
-        "video_mbps": 8.16,
-        "sample_seconds": 19.88,
-        "decoded_frames": 492
+        "video_mbps": 3.02,
+        "sample_seconds": 20.0,
+        "decoded_frames": 500
       },
       "ip_versions": [
         4
       ],
-      "higher_than_snapshot": true
+      "higher_than_snapshot": false
+    },
+    {
+      "channel": "CCTV-10",
+      "source": "best-fan",
+      "url": "http://45.192.97.170:8880/play/265876.m3u8",
+      "status": "video_decoded",
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "codec": "h264",
+        "fps": 25.0,
+        "pixel_format": "yuv420p",
+        "field_order": null,
+        "color_transfer": null,
+        "color_primaries": null,
+        "video_mbps": 3.02,
+        "sample_seconds": 20.0,
+        "decoded_frames": 500
+      },
+      "ip_versions": [
+        4
+      ],
+      "higher_than_snapshot": false
     },
     {
       "channel": "CCTV-10",
@@ -1357,7 +1332,7 @@
         "field_order": null,
         "color_transfer": null,
         "color_primaries": null,
-        "video_mbps": 2.36,
+        "video_mbps": 2.2,
         "sample_seconds": 20.0,
         "decoded_frames": 500
       },
@@ -1365,13 +1340,6 @@
         4
       ],
       "higher_than_snapshot": false
-    },
-    {
-      "channel": "CCTV-10",
-      "source": "best-fan",
-      "url": "http://114.241.110.52:85/tsfile/live/10/1010_1.m3u8?key=txiptv",
-      "status": "unverified",
-      "reason": "FFmpeg strict video decode failed"
     },
     {
       "channel": "CCTV-10",
@@ -1390,20 +1358,43 @@
     {
       "channel": "CCTV-1",
       "source": "best-fan",
-      "url": "http://112.123.243.37:50085/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8",
       "status": "video_decoded",
       "video": {
         "width": 1920,
         "height": 1080,
         "codec": "h264",
-        "fps": 50.0,
+        "fps": 25.0,
         "pixel_format": "yuv420p",
         "field_order": null,
         "color_transfer": null,
         "color_primaries": null,
-        "video_mbps": 8.08,
-        "sample_seconds": 20.04,
-        "decoded_frames": 498
+        "video_mbps": 3.01,
+        "sample_seconds": 21.0,
+        "decoded_frames": 525
+      },
+      "ip_versions": [
+        4
+      ],
+      "higher_than_snapshot": true
+    },
+    {
+      "channel": "CCTV-1",
+      "source": "best-fan",
+      "url": "http://45.192.97.170:8880/play/265867.m3u8",
+      "status": "video_decoded",
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "codec": "h264",
+        "fps": 25.0,
+        "pixel_format": "yuv420p",
+        "field_order": null,
+        "color_transfer": null,
+        "color_primaries": null,
+        "video_mbps": 3.01,
+        "sample_seconds": 21.0,
+        "decoded_frames": 525
       },
       "ip_versions": [
         4
@@ -1419,13 +1410,13 @@
         "width": 1280,
         "height": 720,
         "codec": "h264",
-        "fps": 25.0,
+        "fps": 30.0,
         "pixel_format": "yuv420p",
         "field_order": null,
-        "color_transfer": null,
-        "color_primaries": null,
-        "video_mbps": 1.5,
-        "sample_seconds": 20.0,
+        "color_transfer": "bt709",
+        "color_primaries": "bt709",
+        "video_mbps": 0.42,
+        "sample_seconds": 16.67,
         "decoded_frames": 500
       },
       "ip_versions": [
@@ -1436,16 +1427,9 @@
     {
       "channel": "CCTV-1",
       "source": "best-fan",
-      "url": "http://125.42.150.191:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0",
+      "url": "http://114.241.110.52:85/tsfile/live/1/1001_1.m3u8?key=txiptv",
       "status": "unverified",
-      "reason": "download failed (curl 7, HTTP 000)"
-    },
-    {
-      "channel": "CCTV-1",
-      "source": "best-fan",
-      "url": "http://221.13.234.184:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0",
-      "status": "unverified",
-      "reason": "download failed (curl 28, HTTP 000)"
+      "reason": "FFmpeg strict video decode failed"
     },
     {
       "channel": "CCTV-1",
